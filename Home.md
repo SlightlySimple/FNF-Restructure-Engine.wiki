@@ -1,0 +1,4 @@
+Welcome to the Restructure Engine wiki!
+
+# Getting Started
+To create a mod in Restructure Engine, navigate to the Main Menu and press the Editors Menu key (E by default) to bring up the Editors Menu. From here, click "Create New Mod," enter some information about your mod, then click "Create." This will make a new folder for your mod in the "mods" folder, to which you can add mod assets. You'll have to restart the game after creating a mod for the game to see the mod that you've created. From here, you can add characters, stages, songs, weeks, etc. Make sure any assets of your mod are in the mod's folder, so that the game can read them.
