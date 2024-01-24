@@ -1,5 +1,7 @@
 Welcome to the Restructure Engine wiki!
+
 This wiki documents modding in Restructure Engine, both in terms of specific modding tools and scripting.
+
 Note that this wiki is a work in progress and might not contain a lot of information for a while.
 
 # Getting Started
