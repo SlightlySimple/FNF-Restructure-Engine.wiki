@@ -16,7 +16,11 @@ On the left side of the editor is a menu, and on the default tab of that menu is
 Since many parameters in these Tabs are self-explanatory, this will only briefly go over them.
 
 ## General
-This tab contains basic actions and some options within the editor itself. You can change the preview stage, as well as the character's slot within that stage. You can toggle the character's animation ghost, as well as a second character ghost. You can also "Bake Flipped Offsets" which flips the direction the character is "facing" by default, while also properly flipping their offsets and animations. This is mainly useful for porting to other engines.
+This tab contains basic actions and some options within the editor itself. You can change the preview stage, as well as the character's slot within that stage. You can toggle the character's animation ghost, as well as a second character ghost.
+
+"Create Copy" will allow you to create a duplicate of the current character with another sprite sheet. You will first be prompted to select the other sprite sheet, and then be prompted with where to save the copy and what to save it as.
+
+"Bake Flipped Offsets" will flip the direction the character is "facing" by default, while also properly flipping their offsets and animations. This is mainly useful for porting to other engines.
 
 ## Properties
 This tab controls properties of the character itself, which the exception of the "Lock" checkbox. This prevents a character and it's offsets from being moved in any way, to prevent it happening accidentally. This checkbox is on by default, and must be turned off for a character to be moved.
