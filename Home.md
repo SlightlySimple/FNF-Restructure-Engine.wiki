@@ -9,8 +9,11 @@ To create a mod in Restructure Engine, navigate to the Main Menu and press the E
 
 ## "Create New Mod" fields
 `Mod Name` is the name of your mod. This name, as-is, will be used in the Mods menu, while the created folder will be a truncated camel case version of this name.
+
 `Mod Description` is a short description of the mod, and will be shown in the Mods menu.
+
 `Create Asset Folders` is used to determine which folders your mod will have. `None` means it won't have any, `Simplified` means it will have the most commonly used ones, and `Extended` means it will have less common but still useful ones in addition. `Simplified` is the default.
+
 `Subfolder` is an optional parameter which will be the name of several separating folders inside the mod for various assets. It is highly recommended to use this, as it can prevent unexpected file name conflicts between mods.
 
 ## Adding an icon
