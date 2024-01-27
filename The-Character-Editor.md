@@ -31,6 +31,8 @@ There are two separate "Camera Position" parameters. One is used in-game, and on
 
 If the "Health Icon" field is left blank, the engine will attempt to find an icon that matches the name of the character's JSON.
 
+"Idle Animations" is a comma-separated list of animations that the character will play on every beat of a song, if they are able. If just one animation is in this list, it won't interrupt itself. However, if the same animation is in the list twice, it will be able to interrupt itself.
+
 The "Fill Anim Fields" button will attempt to fill in the "Idle Animations" field automatically based on the animations present in the character (for example, "danceLeft" and "danceRight")
 
 ## Animations
