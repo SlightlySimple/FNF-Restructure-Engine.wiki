@@ -7,6 +7,9 @@ To create the stage, click on the "Stage Editor" text in the Editors Menu to bri
 
 Once you have selected an image, you will be taken into the editor. By default, it will place Boyfriend, Girlfriend, and Daddy Dearest into a void to which you can add pieces to build a stage.
 
+## Adding Pieces
+To get started, click on "Lock Positions" to allow yourself to click and drag pieces around. Then, click on the "Pieces" tab, select an image or sprite sheet from the "Asset" menu. If you're selecting a sprite sheet, click on the "Type" menu and select "animated." Once this is done, click "Add Piece." You can click and drag your new piece around, and go to the "Properties" tab to change it in various ways. If it's a sprite sheet, you can add animations to it by clicking on the "Animations" tab.
+
 ## Saving
 On the left side of the editor is a menu, and on the default tab of that menu is a "Save" button. Clicking this will bring up a file selector which lets you decide where to save the stage. The stage should be saved in the "stages" folder inside the "data" folder of a mod, or in a subfolder of that "stages" folder. It should have the same name as the folder created earlier, which should be the default name given to it by the editor.
 
