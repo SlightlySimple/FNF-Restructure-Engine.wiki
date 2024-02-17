@@ -32,7 +32,7 @@ This tab controls the character slots of a stage. By default, a stage has 3 slot
 
 "Character Slots" controls the amount of slots in the stage.
 
-"Character ID" controls the current slot being edited.
+"Character ID" controls the current slot being edited. This can be changed by clicking on a character in the stage itself.
 
 "Layer" controls when the character spawns relative to other characters. A character with a higher layer will be on top of a character with a lower layer.
 
