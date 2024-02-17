@@ -20,10 +20,12 @@ This tab contains basic actions and some options within the editor itself. You c
 
 "Create Copy" will allow you to create a duplicate of the current character with another sprite sheet. You will first be prompted to select the other sprite sheet, and then be prompted with where to save the copy and what to save it as.
 
+"Lock Positions" prevents a character and it's offsets from being moved in any way, to prevent it happening accidentally. This checkbox is on by default, and must be turned off for a character to be moved.
+
 "Bake Flipped Offsets" will flip the direction the character is "facing" by default, while also properly flipping their offsets and animations. This is mainly useful for porting to other engines.
 
 ## Properties
-This tab controls properties of the character itself, which the exception of the "Lock" checkbox. This prevents a character and it's offsets from being moved in any way, to prevent it happening accidentally. This checkbox is on by default, and must be turned off for a character to be moved.
+This tab controls properties of the character itself.
 
 The "Facing" parameter controls which direction is default for a character (for example, Dad's "Facing" is right and BF's "Facing" is left) and when they will get flipped. If a character's "Facing" is center, the character will never be flipped.
 
