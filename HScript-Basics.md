@@ -40,3 +40,4 @@ Menu scripts are stored in "data/states," except for week-specific scripts which
 - `PlayState.firstPlay` is whether or not the song has actually started since initially loading. This is used for cutscenes, to prevent them from playing again when a player dies or restarts the current song.
 - `game.canStartCountdown` is used to control whether the countdown can start. `game.canEndSong` is used to control whether the post-song events can happen. Both of these are used for cutscenes, and neither of them will prevent the `startCountdown` and `endSong` functions from triggering in scripts.
 - `game.startCountdown()` and `game.endSong()` can be used to manually start the countdown or end the song after a cutscene.
+- `game.endingSong` says whether the song has attempted to end at least once, even if `game.canEndSong` was false. It can be used in functions that trigger both before the start and at the end of a song, to determine which is currently happening.
