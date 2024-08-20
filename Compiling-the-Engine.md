@@ -8,4 +8,4 @@ While I recommend against compiling the engine yourself, it can be done by obtai
 - flixel-ui 2.4.0
 - polymod 1.7.0
 - hscript 2.5.0
-- linc_luajit git
+- linc_luajit git (To install this one type `haxelib git linc_luajit https://github.com/superpowers04/linc_luajit.git`)
