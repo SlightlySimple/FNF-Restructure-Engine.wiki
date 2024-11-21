@@ -2,7 +2,7 @@ Restructure Engine comes with HScript support, allowing you to run code from out
 # Script Types
 ## In-Game
 - Global scripts, which are run on every song, are stored in the "data/autorun" folder.
-- Song-specific scripts are stored in the folder where the song's charts are. A song will attempt to load every script in this folder.
+- Song-specific scripts are stored in the folder where the song's charts are. A song will attempt to load every script in this folder. Note that scripts in subfolders of a song's charts folder will _not_ be loaded, which may be useful if you want to manually load them with other scripts.
 - Song group scripts are stored in the folder where the song's charts folder is, if that folder isn't the "data/songs" folder itself. For example, if the charts are in "data/songs/week1/fresh," these scripts would be inside "data/songs/week1"
 - Scripts for characters, stages, noteskins, events, and note types are stored in the folder where the respective element's JSON file is, and have the same name as the element.
 - Scripts can also manually load other script files.
